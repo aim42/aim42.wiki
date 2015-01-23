@@ -1,0 +1,6 @@
+Welcome to the aim42 wiki!
+
+We use this place to foster discussion - it's **NOT** suited for adding content to the method guide...
+
+
+Hot topic: https://github.com/aim42/aim42/wiki/Pattern-Language-for-Improvement-Approaches[Pattern language for Improvement Approaches] 
