@@ -1,1 +1,14 @@
-TODO: Add overview of approaches
+What *overall* approaches exist for improving systems:
+
+Big Bang:: Keep the existing system for a limited time, apply only critical bugfixes. In parallel, build a replacement system. Replace old by new at predefined time.  
+
+Keep-Data-Toss-Code:: ??
+
+Change-Via-Copy:: (aka Change-Via-Split) Create two or more copies of existing system, one for every client
+or client-category. Remove unwanted parts from every copy and let each copy evolve individually.
+ 
+Strangulate-Bad-Parts:: Successively replace bad parts/components.
+ 
+Frontend-Switch:: Start creating new backend parts. Frontend routes _some_ requests to those new backend parts,
+others still to the existing ones. Gradually enhancing the new backend parts, frontend routes more and more
+requests to new backend.
